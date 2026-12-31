@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp"
+            android:text="Settings / About"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/swAutoCopy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="12dp"
+            android:text="کپی خودکار بعد از پردازش"
+            android:textColor="#C9D1D9" />
+
+        <Switch
+            android:id="@+id/swBanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:paddingVertical="12dp"
+            android:text="قرار دادن بنر Daily Update در اول لیست"
+            android:textColor="#C9D1D9" />
+
+        <Switch
+            android:id="@+id/swHandleVmess"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:paddingVertical="12dp"
+            android:text="پردازش Base64 برای vmess://"
+            android:textColor="#C9D1D9" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="16dp"
+            android:background="#30363D" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="v2rayNplus"
+            android:textColor="#00D4FF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="حذف تکراری‌ها، تشخیص پرچم و کشور، شماره‌گذاری و تگ‌گذاری آفلاین کانفیگ‌ها."
+            android:textColor="#8B949E"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnChannel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#161B22"
+            android:text="کانال تلگرام: @v2rayNplus"
+            android:textColor="#58A6FF" />
+
+        <Button
+            android:id="@+id/btnGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#161B22"
+            android:text="گروه پشتیبانی: @V2RAYNPLUS_GP"
+            android:textColor="#58A6FF" />
+
+        <Button
+            android:id="@+id/btnWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#161B22"
+            android:text="وب‌سایت: v2raynplus.github.io"
+            android:textColor="#3FB950" />
+
+        <Button
+            android:id="@+id/btnBack"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="برگشت"
+            android:textColor="#C9D1D9" />
+    </LinearLayout>
+</ScrollView>
