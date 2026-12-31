@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <path
-        android:fillColor="#0D1117"
-        android:pathData="M0,0 L108,0 L108,108 L0,108 Z" />
-
-    <path
-        android:fillColor="#00D4FF"
-        android:pathData="M24,36 L66,36 L82,54 L66,72 L24,72 Q18,72 18,66 L18,42 Q18,36 24,36 Z" />
-
-    <path
-        android:fillColor="#0D1117"
-        android:pathData="M34,49 A5,5 0 1,0 34,59 A5,5 0 1,0 34,49 Z" />
-
-    <path
-        android:fillColor="#0D1117"
-        android:pathData="M48,47 L54,47 L54,61 L48,61 Z M60,47 L66,47 L66,61 L60,61 Z" />
-</vector>
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_retag_logo"
+        android:roundIcon="@drawable/ic_retag_logo"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Retag">
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
