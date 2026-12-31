@@ -5,16 +5,22 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
+    <!-- پس‌زمینه تیره -->
+    <path
+        android:fillColor="#0D1117"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z" />
+
+    <!-- بدنه تگ -->
     <path
         android:fillColor="#00D4FF"
         android:pathData="M24,36 L66,36 L82,54 L66,72 L24,72 Q18,72 18,66 L18,42 Q18,36 24,36 Z" />
 
-    <circle
-        android:cx="34"
-        android:cy="54"
-        android:r="5"
-        android:fillColor="#0D1117" />
+    <!-- سوراخ تگ (به‌جای circle) -->
+    <path
+        android:fillColor="#0D1117"
+        android:pathData="M34,49 A5,5 0 1,0 34,59 A5,5 0 1,0 34,49 Z" />
 
+    <!-- دو خط داخل تگ -->
     <path
         android:fillColor="#0D1117"
         android:pathData="M48,47 L54,47 L54,61 L48,61 Z M60,47 L66,47 L66,61 L60,61 Z" />
