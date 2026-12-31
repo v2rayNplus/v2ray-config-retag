@@ -1,0 +1,21 @@
+.github/
+  workflows/
+    build-apk.yml
+app/
+  build.gradle.kts
+  src/
+    main/
+      AndroidManifest.xml
+      java/com/v2raynplus/retag/
+        MainActivity.kt
+        SettingsActivity.kt
+      res/
+        layout/
+          activity_main.xml
+          activity_settings.xml
+        values/
+          strings.xml
+          themes.xml
+build.gradle.kts
+settings.gradle.kts
+gradle.properties
