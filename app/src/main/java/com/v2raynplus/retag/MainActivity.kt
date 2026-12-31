@@ -238,9 +238,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun flagToCode(flag: String): String {
-        if (flag.codePointCount(0, flag.length) != 2) return ""
+        if (flag.length < 4) return ""
         val cp1 = flag.codePointAt(0)
-        val cp2 = flag.codePointAt(Character.offsetByCodePoints(flag, 0))
+        val cp2 = flag.codePointAt(2)
+        if (cp1 !in 0x1F1E6..0x1F1FF || cp2 !in 0x1F1E6..0x1F1FF) return ""
         val c1 = (cp1 - 0x1F1E6 + 'A'.code).toChar()
         val c2 = (cp2 - 0x1F1E6 + 'A'.code).toChar()
         return "$c1$c2"
